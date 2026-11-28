@@ -37,7 +37,7 @@
 
 ## At a glance
 
-| | |
+| Feature | Details |
 |---|---|
 | **Sports** | Soccer, American football, baseball, Summer and Winter Olympics |
 | **Competitions** | 22, including the NFL, NCAA football, MLB, Premier League, LaLiga, Bundesliga, Serie A, Ligue 1, Champions League, MLS and the FIFA World Cup |
